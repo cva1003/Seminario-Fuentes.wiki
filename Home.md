@@ -4,4 +4,4 @@ Nuestro estudio se va a centrar en la busqueda de una posible relación entre la
 
 * Claudia Valentín [cva.1003@alu.ubu.es](mailto:cva.1003@alu.ubu.es)
 * Nisrine Fariss [nfl.1006@alu.ubu.es](mailto:nfl.1006@alu.ubu.es)
-* Jacinto Javier Perez [jpo.2002@alu.ubu.es](mailto:jpo.2002@alu.ubu.es)
+* Jacinto Javier Perez [jpo.2002@alu.ubu.es](mailto:jpo.1002@alu.ubu.es)
